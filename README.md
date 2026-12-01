@@ -1,7 +1,7 @@
 # 🎯 Interview Prep - 每天一道题,六周拿下大厂 Offer
 
-[![Progress](https://img.shields.io/badge/进度-Week%2028%20Day%20179-blue)](./memory/interview-prep.md)
-[![Daily Update](https://img.shields.io/badge/🔥%20每日更新-已连续%20179%20天-success)](https://github.com/albert-lv/interview-prep/commits/main)
+[![Progress](https://img.shields.io/badge/进度-Week%2029%20Day%20180-blue)](./memory/interview-prep.md)
+[![Daily Update](https://img.shields.io/badge/🔥%20每日更新-已连续%20180%20天-success)](https://github.com/albert-lv/interview-prep/commits/main)
 [![Last Commit](https://img.shields.io/github/last-commit/albert-lv/interview-prep/main?label=上次更新)](https://github.com/albert-lv/interview-prep/commits/main)
 [![Topics](https://img.shields.io/badge/覆盖-算法%20%7C%20OS%20%7C%20网络%20%7C%20系统设计-orange)]()
 
@@ -9,7 +9,7 @@
 >
 > 每天 20:42 自动推送:一道算法题 + 一页面试速查。跟着走,6 周后你会感谢自己。
 >
-> 🎉 **连续更新 179 天，从未中断！**
+> 🎉 **连续更新 180 天，从未中断！**
 
 ---
 
@@ -19,12 +19,12 @@
 
 | 特性 | 说明 |
 |---|---|
-| 🔄 **每日双更** | 早上 Agent 工具技巧，晚上算法 + 面试考点，**已经连续更新 179 天** |
+| 🔄 **每日双更** | 早上 Agent 工具技巧，晚上算法 + 面试考点，**已经连续更新 180 天** |
 | 📅 **6 周系统计划** | 不是零散刷题,按主题递进(DP → 数据结构 → 网络 → 系统设计) |
 | 🎤 **面试导向** | 每道题带「面试官会怎么问」+「一句话速答」 |
 | ✅ **可运行代码** | 不是伪代码,是能直接 `gcc` 或 `go run` 的 |
 
-### 今日更新（Day 179 · 2026-11-30 · Week 28 Day 6 🛒 网一现场日 · Week 28 收官）— 多模式匹配（Aho-Corasick = 攻击行为序列检测的算法内核：Trie + BFS fail + last output link·一趟扫描字符不回退·O(Σ|p|+m+z)·Go 实测后缀模式同时命中）/ 红队与评测规模化收官日 × 🔥 Visa 黑五评测实锤（11/27-28：22 模型 × 15 任务 → 42.8% 失败；最扎眼的是 54% 的失败运行中模型仍执行了购买决策且买错 = 评测断言必须从「结果」升级为「行为序列」——失败后的行为模式比失败本身重要）× GPT-6 Cyber × Dragos 模拟电厂靶场（11/7：网络安全评级首升 Critical·range 里自主分离 OT 资产发现 2 零日 = cyber range 四要素标杆[隔离/保真/地面真值/回环]）× 网一现场日（Adobe：$71 亿 +10.4%·AI 流量翻倍但成交仅 0.4% 笔/0.2% 额·54% 用 AI 购物仅 23% 信任代付 = 31 点信任鸿沟·亚马逊封锁 Muse 起诉 Perplexity = 流量 ≠ 成交）× 欧盟委员会确认遭 AI 辅助攻击（11/23：服务中断 >10 天·ARTEX 关库后代码仍在流传 = 攻击框架开源化·模式库更新速度 = 检测窗口期倒数）× 香港连环泄露（11/24-26：OneDegree 11 万 + URBTIX 130 万 + 医院 = 180 万+）× 背景板（蚂蚁 CyberGym 98.5%[37 类漏洞·CVE+CNNVD 双源 = 评测集规模化范本]·黄仁勋 12/3 听证倒计时 3 天）- 🛒 [多模式匹配（Aho-Corasick）/ 红队与评测规模化收官日](week28/2026-11-30-aho-corasick-attack-sequence-detection.md) — 算法题「Aho-Corasick 自动机」= **Trie 共享前缀 + BFS 建 fail（父层依赖链）+ last output link·文本指针单调右移·一趟扫描 k 个模式·O(Σ|p|)/O(m+z)**（Go 实测：`cat /etc/shadow` 与 `etc/shadow` 后缀模式同时命中 = last 链活证据·三坑：fail 必须 BFS/输出忘走 last 链漏报/根孩子自环特判·进阶六连：KMP 退化关系/Wu-Manber + Hyperscan/后缀链 z 下界/事件 token 序列化 + 时间窗 = 行为序列检测/双数组 Trie + 布隆预过滤/与正则引擎关系）·工程映射 = **IDS = AC 生产形态**（模式库离线编译 + 流量在线单趟扫描·TTP 链编码成 token 序列 = 行为序列检测器·AC 精确 vs ML 异常 = 分层串联提名-验票）·热点：**Visa 黑五评测（42.8% 失败 vs 54% 失败仍购买 = 行为序列断言 > 结果断言）**·**GPT-6 Cyber × Dragos 模拟电厂（Critical 级模型 + cyber range 基础设施 = 自主发现 2 零日）**·**网一现场（$71 亿·AI 流量翻倍成交 0.4% = 信任鸿沟）**·**欧盟 EC 遭 AI 辅助攻击（ARTEX 关库代码仍在流传）**·**香港连环泄露 180 万+** / 面试技巧：检测引擎五层设计（编译/匹配/时效窗/降噪/回归）+ Visa 数据三层解读 + cyber range 四要素（保真 = 桥清单选子图 = 本周串句高光）+ 评测集三来源三门禁 + 误报治理三步（帕累托/告警预算制/考核 MTTR）·金句「**已知攻击的检测，本质是把 5 万条 TTP 编译成一台状态机，让 10⁷ 级的事件流只被扫描一遍。评测不规模化，红队就是在给空气打工。**」**想看今天的内容?直接点上面 👆**
+### 今日更新（Day 180 · 2026-12-01 · Week 29 Day 1 🔐 安全运营工程化开营日）— 凭证轮换的依赖图排序（拓扑排序 = 事件响应的收敛引擎：Kahn BFS·入度 0 剥离·成环 = break-glass·O(V+E)）/ 安全运营工程化开营日 × 🔥 Todoist 数据泄露全解剖（11/22-23：被盗 VCS 凭证 → 修改 CI 工作流 → SSO 管理凭证 → 接管员工账号 → 云基础设施 → 6% 用户 SHA-1 哈希·17:01 检测到 17:10 遏制 = 9 分钟响应·攻击者搜用户内容找 seed phrase/私钥 = 内容级密钥猎杀）× 1Password 后端泄露（11/19：一个 GitHub 账号 → 推送恶意代码到后端 → CI/CD 沦陷 = 开发者身份→源码→CI/CD→生产 教科书式供应链）× Chainalysis 遭"攻击智能体技术"入侵（全用户 live token 暴露 = AI agent 入侵新攻击品类）× Drupal CVE-2026-136716 在野利用（CISA KEV 补丁死线）× Nvidia 12/3 听证前夜（黄仁勋出席参议院「保护美国 AI 优势：监督出口管制」·收紧中企远程访问·高端芯片租赁价跌 30-40%）× Anthropic 推迟下一代模型 + 提 AI "速度限制" = 安全治理进入立法快车道 - 🔐 [凭证轮换的依赖图排序（拓扑排序）/ 安全运营工程化开营日](week29/2026-12-01-credential-rotation-topological-sort-security-ops.md) — 算法题「凭证轮换排序 = 拓扑排序」= **Kahn BFS：建图 A→B（先换 A 再换 B）→ 入度 0 入队 → 逐层剥离·成环 = break-glass·O(V+E)**（Go 实测 Todoist 攻击链 7 凭证轮换 + 成环熔断·三坑：边方向建反/环检测只写一半/忽略并行轮换·进阶六连：关键路径 = DAG 最长路径/增量轮换 = 反向 BFS 爆炸半径/break-glass 带外打破环/优先级队列关键凭证先换/失败断点续传 = 幂等轮换/动态依赖图增量重排）·工程映射 = **事件响应收敛引擎**（先换 A 再换 B 的必要性 = 攻击者用未失效 A 重读新 B = 白换·拓扑序 = 单调收敛·完成度 dashboards = 可度量）·热点：**Todoist 分钟级时间线（27h 攻击窗口 vs 9min 遏制 = runbook 预定义的胜利）**·**1Password GitHub→CI/CD→后端（供应链教科书）**·**Chainalysis agentic 攻击（检测工程新品类）**·**遗留 SHA-1 = 技术债在安全事件时一次性结清**·**检测工程三信号时间序列关联（单事件合规序列恶意）** / 面试技巧：Todoist 式 30 分钟应急五层（止血/建图/轮换/验证/披露）+ 遗留哈希迁移三层（惰性升级/强制重置/超期禁用）+ 内容密钥扫描四步（规则库/分层执行/分级响应/隐私边界）+ 检测工程攻击链告警表 + 安全运营工程化三层（runbook→代码/知识→图/事件→数据）·金句「**先换钥匙，再换锁，最后换门。技术债的利息在安全事件发生时一次性结清。**」**想看今天的内容?直接点上面 👆**
 ---
 
 ## 🗓 周计划(穿插式,不累死)
@@ -41,7 +41,7 @@
 
 > 💡 **节奏设计**:周一/周五主菜(重难点),周三换口味(数据结构/算法),周六复盘,周日彻底休息。
 >
-> 🔥 **当前状态**：Week 28「Multi-Agent 系统架构实战」**全周收官 🏁**（Day 174 秘密传播 ✓ → Day 175 消息协议与安全通信 ✓ → Day 176 拜占庭容错与群体决策 ✓ → Day 177 复盘日：信任金字塔全图 + 混合模拟面试 ✓ → Day 178 关键连接 Tarjan 割边 + 混沌测试 ✓ → Day 179 Aho-Corasick 攻击行为序列检测 + 评测规模化收官 ✓），**每日更新从未中断**。下一课：Day 180 周二 2026-12-01 新一周开营（12 月 CISA KEV 首更 + 黄仁勋 12/3 参议院听证现场 + 网一完整成绩单周度审计）。上一周：Week 27「推理成本与容量工程实战」已收官 🏁（Day 169 负载均衡调度：Makespan·LPT·Power of Two Choices ✓ → Day 170 排队论与容量水位线：LC 621·Little's Law·Erlang C ✓ → Day 171 电力成本与潮汐调度 ✓ → Day 172 容量规划与成本归因：LC 188/714·七行账单 ✓ → Day 173 收官：LC 1235 加权区间调度·成本-容量-路由一体化控制台[度量→决策→治理]·黄仁勋复职 = 11 天最贵故障恢复 ✓）。
+> 🔥 **当前状态**：Week 29「安全运营工程化」**Day 1 进行中 🔐**（Day 180 凭证轮换拓扑排序 = 事件响应收敛引擎 ✓ → Day 181 待开始：检测工程与信号关联）。上一周：Week 28「Multi-Agent 系统架构实战」已收官 🏁（Day 174 秘密传播 ✓ → Day 175 消息协议与安全通信 ✓ → Day 176 拜占庭容错与群体决策 ✓ → Day 177 信任金字塔全图 + 混合模拟面试 ✓ → Day 178 关键连接 Tarjan 割边 + 混沌测试 ✓ → Day 179 Aho-Corasick 攻击行为序列检测 + 评测规模化收官 ✓）。上上周：Week 27「推理成本与容量工程实战」已收官 🏁（LC 621 排队论·LC 1235 加权区间调度·成本-容量-路由一体化控制台 ✓）。**每日更新从未中断，连续 180 天。**
 
 ---
 
@@ -67,15 +67,18 @@ week22/   # Inference 系统工程(serving 架构/KV cache 与 prefix caching/�
 week23/   # Multi-Agent 工程实战(协调协议与共识/agent 间消息与黑板/多 agent 预算与结算/群体容错与拜占庭行为/评测与红队规模化)
 week24/   # 长时程 Agent 工程(状态持久化与 checkpoint/心跳与健康检查/可观测性/容错分类与自动恢复/混沌测试与故障注入)
 week25/   # Agentic RL 训练基础设施实战(rollout 与异步解耦/权重同步与一致性/奖励服务与容错/训练安全与成本/收官复盘)
+week26/   # 推理成本与容量工程实战(负载均衡调度/排队论与容量水位线/电力成本与潮汐调度/容量规划与成本归因/一体化控制台)
+week28/   # Multi-Agent 系统架构实战(秘密传播/消息协议与安全通信/拜占庭容错/信任金字塔/混沌测试/Aho-Corasick 攻击序列检测)
+week29/   # 安全运营工程化(凭证轮换拓扑排序/检测工程/事件响应/内容密钥扫描/披露与合规)
 agent-tips/   # 每日 Agent 工具技巧(Claude Code / Kimi Code / Windsurf)
 memory/       # 进度追踪 & 学习笔记
 ```
 
 **最新内容**（倒序）：
+- 🔐 [Day 180 — 凭证轮换的依赖图排序（拓扑排序 = 事件响应的收敛引擎：Kahn BFS·入度 0 剥离·成环 = break-glass·关键路径 = DAG 最长路径·O(V+E)）/ 安全运营工程化开营日](week29/2026-12-01-credential-rotation-topological-sort-security-ops.md)（**Kahn BFS：建图 A→B（先换 A 再换 B）→ 入度 0 入队 → 逐层剥离·成环返回空 = break-glass·O(V+E)**（Go 实测 Todoist 攻击链 7 凭证轮换 + 成环熔断·三坑：边方向建反/环检测只写一半/忽略并行轮换·进阶六连：关键路径 = DAG 最长路径/增量轮换 = 反向 BFS 爆炸半径/break-glass 带外打破环/优先级队列关键凭证先换/失败断点续传 = 幂等轮换/动态依赖图增量重排） / 工程映射：**事件响应收敛引擎**（先换 A 再换 B 的必要性 = 攻击者用未失效 A 重读新 B = 白换·拓扑序 = 单调收敛·完成度 dashboards = 可度量） / 热点：**Todoist 泄露全解剖（27h 攻击窗口 vs 9min 遏制 = runbook 预定义的胜利·攻击者搜用户内容找密钥 = 内容级密钥猎杀·遗留 SHA-1 = 技术债一次性结清）**·**1Password GitHub→CI/CD→后端（供应链教科书）**·**Chainalysis agentic 攻击（检测工程新品类）**·**Drupal CVE-2026-136716 在野利用**·**Nvidia 12/3 听证前夜（出口管制·中企远程访问收紧·芯片租赁价跌 30-40%）** / 面试技巧：Todoist 式 30 分钟应急五层 + 遗留哈希迁移三层 + 内容密钥扫描四步 + 检测工程攻击链告警表 + 安全运营工程化三层电梯演讲·金句「**先换钥匙，再换锁，最后换门。技术债的利息在安全事件发生时一次性结清。**」）
 - 🛒 [Day 179 — 多模式匹配（Aho-Corasick = 攻击行为序列检测的算法内核：Trie + BFS fail + last link·一趟扫描·O(Σ|p|+m+z)）/ 红队与评测规模化收官](week28/2026-11-30-aho-corasick-attack-sequence-detection.md)（**Trie + BFS fail（父层依赖链）+ last output link·文本指针单调右移·k 模式一趟扫描**（Go 实测后缀模式同时命中 = last 链活证据·三坑：fail 必须 BFS/忘走 last 链漏报/根孩子自环特判·进阶六连：KMP 退化/Hyperscan 工程形态/z 下界/事件 token + 时间窗 = 行为序列检测/双数组 Trie + 布隆/与正则引擎关系） / 工程映射：**IDS = AC 生产形态**（模式库离线编译 + 流量在线单趟·TTP 编码 = 行为序列检测器·AC 精确 vs ML 异常 = 分层串联） / 热点：**Visa 黑五评测实锤（42.8% 失败·54% 失败仍购买且买错 = 行为序列断言 > 结果断言）**·**GPT-6 Cyber × Dragos 模拟电厂靶场（Critical 级·range 自主发现 2 零日 = cyber range 四要素标杆）**·**网一现场（Adobe $71 亿 +10.4%·AI 流量翻倍成交 0.4% = 信任鸿沟 31 点·亚马逊封锁 Muse 起诉 Perplexity）**·**欧盟 EC 遭 AI 辅助攻击（ARTEX 关库代码仍在流传 = 模式库更新速度 = 检测窗口期倒数）**·**香港连环泄露 180 万+** / 面试技巧：检测引擎五层设计 + Visa 数据三层解读 + cyber range 四要素（保真 = 桥清单选子图 = 本周串句高光）+ 评测集三来源三门禁 + 误报治理三步（告警预算制·考核 MTTR）·金句「**已知攻击的检测，本质是把 5 万条 TTP 编译成一台状态机，让 10⁷ 级的事件流只被扫描一遍。**」）
 - 🧨 [Day 178 — 关键连接（LC 1192 · Tarjan 割边 = 故障注入的数学形态：dfn/low 一次 DFS·`low[w] > dfn[u]`·回边用 dfn[v]·O(n+m) 全量单点故障清单）/ Multi-Agent 红队与混沌测试日](week28/2026-11-29-critical-connections-tarjan-chaos-red-team.md)（**Tarjan low-link：dfn 时间戳 + low[一条回边能到的最小 dfn]·桥判定 `low[w] > dfn[u]`·回边取 min 用 dfn[v] 不用 low[v]·平行边用 edgeID 跳父边·O(n+m)**（Go 实测链全桥/双环零桥/双簇单信道·三坑：回边误用 low[v]/按节点跳父边/只从 0 DFS·进阶六连：割点 kill switch 清单/Menger = 3f+1 图论精确形/e-BCC 缩点/逆序加边/SCC/定向注入 m/k 倍收益） / 工程映射：**混沌测试验证三层防御**（L1 Tarjan 桥清单按爆炸半径定向注入·L2 注入乱序重复验幂等[Dragos：隐私标志只约束第一跳]·L3 割点 kill f 实例验 quorum = 没上赛车的引擎） / 热点：**GT13 解剖（99 IP·1400+ 会话·24 台 Check Point 管理服务器沦陷·ZULT 植入 = 红队规模化真实样本·管理面比数据面肥）**·**Dragos 金丝雀 = 故障注入安全版（200 万 prompt·3 商被入侵不知情·Together AI 竟是 AI 编码 agent 提交凭证·ZDR 只保第一跳·造蜜/播种/守株/量化）**·**Check Point 双线作战（GT13 vs PHP2Shell = 组织响应编排也要测）**·**GreyNoise AI Cyber Index（46 模型真实防御基准 = 评测规模化）**·**网一倒计时 1 天（Klaviyo 25.99 亿购物者/$5.27 亿 KAV）** / 面试技巧：混沌平台四层骨架 + GT13 三层响应[管理面独立信任域/双人 elicitation/session-graph 机器节奏冻结] + 金丝雀四步 + 「恢复有效性 = 数学上限 × 注入实验通过率 × 复盘闭环」+ ZDR 三教训·金句「**红队已经规模化，评测不规模化就是裸奔。许愿不产生可用性，测量才产生。**」）
 - 🔁 [Day 177 — 信任瓶颈路径（Widest Path · 三算法合流：瓶颈 Dijkstra 最大堆 + min 松弛·TTL 约束 BF 快照·attestation BM 计数 2/3 quorum）/ 信任金字塔复盘 + 混合模拟面试](week28/2026-11-28-trust-pyramid-widest-path-mock-interview.md)（**改造 Dijkstra = 最大堆 + min(b, trust[v]) 松弛·min 单调性贪心·O((n+m) log n)·TTL 一变退回 BF 状态扩容 = 信任换跳数**（Go 实测 50/30/50 三档 + attestation 75 分·三坑：堆方向/约束下用堆/信任分静态化·进阶六连：先准入后优化/信任分 λ 衰减/Shamir 第 k 大瓶颈[最大流]/监测器递归 3f+1[黎曼同构]/增量 SPT/服务网格 trust domain） / 工程映射：**信任金字塔全图 L1 通信图 → L2 消息协议 → L3 容错机制**（WeaveLotus 默认凭证 = 未认证的边·五角大楼 Claude Code 无 NHI = 路由表无此节点·瑞士案 = 三层结业考题·白宫豁免 = 三层证据链） / 热点：**黑五战报出炉（Forter：agentic 109×·$231 vs $105·Muse 51%·$4.8B +18%·Salesforce +104% = 百万 agent 首份成绩单）**·**瑞士首次确认 AI agent 攻破关键基础设施（11/27：4/5 用 AI·2 起得手·NCSC Schütz）**·**WeaveLotus 默认凭证五连破 + Cacti 4HTTP2SHELL 0day（配置漂移 = 图快照失真）**·**pentest 行业被 AI 改造（2027/2 agent 上岗·攻防同构）** / 面试技巧：混合模拟面试五连（30 分钟信任路由网关设计 / 瑞士案 72h 应急止血-画图-补票 / 黑五三数据读法 = 窗口期·拦错真客户贵 / 默认凭证 = 权重假装 +∞ 的边 / 管理层三句话 = 白宫证据链）·金句「**三者是同一张图的三次投影。信任图必须是测出来的，不是申报出来的。**」）
-- 🖤 [Day 176 — 多数派投票（LC 169→229 · Boyer-Moore = 拜占庭 quorum 算法直觉：>n/3 = 3f+1·提名-验票两段式）/ 拜占庭容错与群体决策](week28/2026-11-27-majority-vote-lc229-byzantine-consensus.md)（**Boyer-Moore：鸽巢 k−1 槽·第一遍提名第二遍验票（提名 ≠ 当选）·O(n)/O(1) 流式 = streaming 唯一解**（Go 实测 [3,2,3]/[1,1,1,3,3,2,2,2] + 拜占庭 n=3f+1 演示·三坑：漏验票/HashMap 之辩/k−1 推广·进阶六连：分治/streaming 下界/Misra-Gries top-k/有序 O(1)/分布式分片合并） / 工程映射：**黑五网关实时多数派检测**（Misra-Gries O(k) 槽流式·提名 = prepare/验签 = commit·坏 bot 37-42% 世界数票 = 数敌·三日递进：传播×路由×容错全图） / 热点：**黎曼猜想机器共识达成（11/20-21：1700 万行 Lean·3 内核 × 数十复现 = 冗余验证 quorum·邓煜等可读版 = 副本共识 ≠ 客户端确认）**·**Black Friday 此刻开闸 7 小时（20% 流量来自 AI agents·$142 亿上年实绩·Visa TAP 首战·坏 bot 37-42%）**·**MiniMax Talkie 遭苹果全球下架（11/26 = 平台超级节点否决权）**·**美国算力管制收紧（Reuters 11/26：智谱 3 万亿推迟·星辰 4.1 昇腾 910C 共识工程）**·**AWS Decider v2 判别降级（成本 -98% = 群体决策工程化杠杆）** / 面试技巧：PBFT 三件套手推（3f+1 不等式/quorum 交集/三阶段各答一问）+ 黎曼猜想三层共识话术（机器/专家/大众）+ 黑五群体决策（个体理性 ≠ 全局理性·身份 = quorum 准入·全拒收 = 最保守 quorum）+ 投票有用 vs 有害（错误相关/判别降级/理由审计）·金句「**多数派算法教你数票，拜占庭容错教你决定信谁。**」）
 
 
 1. 点右上角 ⭐ **Star** 本仓库(给自己一点仪式感)
@@ -145,9 +148,9 @@ if (n == -1 && errno == EAGAIN) {
 
 ## 📊 进度追踪
 
-当前进度：**Week 28 Day 179 🛒 收官日 · 多模式匹配（Aho-Corasick）+ 攻击行为序列检测与评测规模化**（✅ Trie + BFS fail + last output link·一趟扫描字符不回退·O(Σ|p|+m+z)·Go 实测后缀模式同时命中·进阶：KMP 退化/Hyperscan/z 下界/事件 token + 时间窗/双数组 Trie/正则引擎关系 + IDS = AC 生产形态[TTP 编码 = 行为序列检测器·AC 精确 vs ML 异常分层串联] + Visa 黑五评测实锤[22 模型 × 15 任务 42.8% 失败·54% 失败仍购买 = 结果断言 → 行为序列断言] + GPT-6 Cyber × Dragos 模拟电厂[Critical 级模型·range 自主发现 2 零日 = cyber range 四要素：隔离/保真(桥清单选子图)/地面真值/回环] + 网一现场[Adobe $71 亿 +10.4%·AI 流量翻倍成交 0.4% = 信任鸿沟 31 点·亚马逊封锁 Muse 起诉 Perplexity] + 欧盟 EC 遭 AI 辅助攻击[ARTEX 关库代码仍在流传 = 模式库更新速度 = 检测窗口期倒数] + 香港连环泄露 180 万+[OneDegree 11 万 + URBTIX 130 万 + 医院] + 评测集规模化三来源三门禁[真实脱敏/CVE+CNNVD 双源/合成变异 × 可复现/确定性/版本化 + SWE-bench 基准饱和警示] + 误报治理三步[帕累托定位/提名-验票两段式 + 告警预算制/考核 MTTR]）·**Day 180（Week 29 Day 1）周二 2026-12-01 新一周开营 待开始**（12 月 CISA KEV 首更复盘 + 黄仁勋 12/3 参议院听证现场「保护美国 AI 优势：监督出口管制」+ 网一完整成绩单周度审计）
+当前进度：**Week 29 Day 180 🔐 开营日 · 凭证轮换的依赖图排序（拓扑排序 = 事件响应的收敛引擎）+ 安全运营工程化开营**（✅ Kahn BFS 拓扑排序·入度 0 剥离·成环 = break-glass·O(V+E)·Go 实测 Todoist 攻击链 7 凭证轮换 + 成环熔断·进阶：关键路径 = DAG 最长路径/增量轮换 = 反向 BFS 爆炸半径/break-glass/优先级轮换/幂等断点续传/动态增量重排 + Todoist 泄露全解剖[27h 攻击窗口 vs 9min 遏制 = runbook 的胜利·内容级密钥猎杀·遗留 SHA-1 = 技术债一次性结清] + 1Password GitHub→CI/CD→后端[供应链教科书] + Chainalysis agentic 攻击[检测工程新品类] + Drupal CVE-2026-136716 在野利用[CISA KEV] + Nvidia 12/3 听证前夜[出口管制·中企远程访问收紧] + Anthropic 推迟模型 + AI 速度限制提案 = 安全治理立法快车道 + 应急设计五层[止血/建图/轮换/验证/披露] + 遗留哈希迁移三层[惰性升级/强制重置/超期禁用] + 内容密钥扫描四步 + 检测工程三信号时间序列关联 + 安全运营工程化三层电梯演讲[runbook→代码/知识→图/事件→数据]）·**Day 181（Week 29 Day 2）周三 2026-12-02 待开始**（检测工程与信号关联：滑动窗口 + 变点检测 + 多信号关联规则引擎·黄仁勋 12/3 参议院听证现场·AWS re:Invent 安全产品发布周·CISA KEV 12 月首更复盘）
 
-**更新记录**：已连续更新 **179** 天
+**更新记录**：已连续更新 **180** 天
 详细进度见 [`memory/interview-prep.md`](memory/interview-prep.md)。
 
 ---
