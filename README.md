@@ -1,7 +1,7 @@
 # 🎯 Interview Prep - 每天一道题,六周拿下大厂 Offer
 
-[![Progress](https://img.shields.io/badge/进度-Week%2029%20Day%20184-blue)](./memory/interview-prep.md)
-[![Daily Update](https://img.shields.io/badge/🔥%20每日更新-已连续%20184%20天-success)](https://github.com/albert-lv/interview-prep/commits/main)
+[![Progress](https://img.shields.io/badge/进度-Week%2029%20Day%20185-blue)](./memory/interview-prep.md)
+[![Daily Update](https://img.shields.io/badge/🔥%20每日更新-已连续%20185%20天-success)](https://github.com/albert-lv/interview-prep/commits/main)
 [![Last Commit](https://img.shields.io/github/last-commit/albert-lv/interview-prep/main?label=上次更新)](https://github.com/albert-lv/interview-prep/commits/main)
 [![Topics](https://img.shields.io/badge/覆盖-算法%20%7C%20OS%20%7C%20网络%20%7C%20系统设计-orange)]()
 
@@ -9,7 +9,7 @@
 >
 > 每天 20:42 自动推送:一道算法题 + 一页面试速查。跟着走,6 周后你会感谢自己。
 >
-> 🎉 **连续更新 184 天，从未中断！**
+> 🎉 **连续更新 185 天，从未中断！**
 
 ---
 
@@ -19,12 +19,12 @@
 
 | 特性 | 说明 |
 |---|---|
-| 🔄 **每日双更** | 早上 Agent 工具技巧，晚上算法 + 面试考点，**已经连续更新 184 天** |
+| 🔄 **每日双更** | 早上 Agent 工具技巧，晚上算法 + 面试考点，**已经连续更新 185 天** |
 | 📅 **6 周系统计划** | 不是零散刷题,按主题递进(DP → 数据结构 → 网络 → 系统设计) |
 | 🎤 **面试导向** | 每道题带「面试官会怎么问」+「一句话速答」 |
 | ✅ **可运行代码** | 不是伪代码,是能直接 `gcc` 或 `go run` 的 |
 
-### 今日更新（Day 184 · 2026-12-05 · Week 29 Day 5 📋 披露与合规日）— 并发披露义务排期（排序 + 最小堆 = 合规团队要几个人：按发现时间扫描·先释放已交稿专员再派活·最大区间重叠 = 峰值并发数·O(n log n)）/ 披露与合规 — 🔥 **DoorDash 12/3-12/4 披露 11 月遭 AI 工具攻击（泄露姓名/邮箱/电话/取送地址·密码与支付卡未受影响 = 负面披露定心丸·执法机关 + 独立 IR 公司双背书·今天仍在发酵）** × **NSA/ONCD/CISA 双声明结构（12/2 同日：「不构成即时广泛威胁」+「立即加速迁移」= 对公众说别恐慌·对行业说别拖延）** × **Matthew Prince「No, we can't give you all the details yet」+ NIST 12/3 预告「更激进的弃用时间表」= 披露 what/who/when·暂缓 how** × **Tailscale 本周直接发版 ML-KEM-768 后量子密钥交换（合规动作以天计的速度范本）** = 「披露决策不是即兴创作，而是预演剧本的执行——对监管快，对用户准，对攻击者慢。」 - 🔥 [并发披露义务排期（排序 + 最小堆）/ 披露与合规日](week29/2026-12-05-disclosure-compliance-concurrent-obligations.md) — 算法题「合规团队排期：n 起泄露事件各占用一名专员从发现到披露提交，最少要几名？」= **按 discover 排序 + 小顶堆存忙到几点·for 循环释放所有 submit <= discover·堆大小历史 max = 最少专员·O(n log n)**（Go 实测 5 事件：拖到最后披露峰值 3 vs Todoist 式 10 分钟披露峰值 2 = 披露速度本身就是合规容量管理·三坑：释放派活顺序写反 = 假峰值/submit == discover 要用 <= 无缝衔接/只 peek 不循环 pop·进阶六连：专员异构按法域分桶/Moore-Hodgson 最小迟交数 = 资源不足先保死线紧的/抢占 + checkpoint 交接/并发逼近 k 提前告警外部律所/峰值时段报告/法定时钟 = 日历时间 vs 工作日 = 时钟计算器是全系统最该单测的模块）·工程映射 = **披露拖延 = 推高自己的并发峰值**·面试技巧：披露时机四约束框架（法定时钟 × 调查置信度 × 执法协调 × 用户风险·Todoist 17:01→17:11 十分钟 = 剧本预演胜利）+ GDPR 72h 从「意识到」起算 + 分阶段通知 + 内部 48h 目标（deadline 是 timeout 不是 SLA 目标值）+ 披露五受众五颗粒度（用户/监管/客户/执法/安全社区）+ 披露流水线五层设计（接入打标 → 时钟计算器 → materiality rubric 分诊 → 排期执行 + Merkle 审计 → 30 天复盘回写）+ 行为面「老板不让上报」升级五步（记录/书面风险陈述/给选项/合规通道/不复仇复盘）·金句「**披露拖延从来不是谨慎，它只是把专员钉在案头，推高你自己的并发峰值。**」**想看今天的内容?直接点上面 👆**
+### 今日更新（Day 185 · 2026-12-06 · Week 29 Day 6 🏁 复盘收官日）— 事件全链路收敛时间（拓扑排序 + 关键路径 DP = 复盘会的终极问题：Kahn 剥离 + dp[v] = dur[v] + max(dp[u])·O(V+E)）/ Week 29 五课串讲 + 混合模拟面试 — 🔥 **DoorDash 事件周末跟踪（12/6 shattered.io 头条：4 国 0 计数 = 美/加/澳/新四市场·受影响人数未公开·官方 "accessed" vs 报道 "accessed and taken"·背景板 = FBI ARTEX 警告 + GTG-1002 实测 AI 执行 80-90% 战术工作）** × **Cloudflare Project Quantum Leap（12/3：全 PQC 从 2029 提前到 2027·73% 浏览器连接已后量子 = 企业级监管响应速度正面范本）** × **NIST 预告更激进弃用时间表（方向已给日期未出 = 本周最大悬念）** × **OpenAI + Anthropic 12/5 据报道联合声明（内部 PQC 迁移提前至 2027 上半年）** × **黄仁勋 12/9 众院闭门听证倒计时 3 天** = 「所有『响应快』的故事，拆开都是『准备早』。」 - 🔥 [事件全链路收敛时间（拓扑排序 + 关键路径）/ Week 29 收官](week29/2026-12-06-week29-finale-critical-path-security-ops.md) — 算法题「DoorDash 式事件全链路：12 任务 DAG 最快多久收敛？」= **Kahn 拓扑 + dp[v] = dur[v] + max(dp[u])·答案 = max(dp) = DAG 最长路径·O(V+E)**（Go 实测 29h：关键路径 = 接入→依赖图重建→凭证轮换→materiality 评审→披露稿→披露→复盘·执法协调 slack=8h 加人也白搭·三坑：dp 初始化漏加自身耗时/拓扑序当答案/环检测只做一半·进阶六连：parent 回溯关键路径/k 有限并行 = NP-hard + 列表调度近似比 2-1/k/压缩只压关键路径/PERT 三点估计/共享小组退回双堆/增量拓扑）·五课串讲一张图：检测压缩窗口（滑窗关联）→ 止血单调收敛（拓扑排序）→ 清点资产（熵扫描）→ 分配带宽（双堆调度）→ 兑现承诺（披露排期）→ 关键路径保证诚实·面试技巧：Q1 全链路系统五层设计 + Q2 AI 攻击全链路检测响应（根因没变变的是速度规模成本）+ Q3 Cloudflare 敢提前两年的三层拆解（信号强度 × 准备度 = 提前量）+ Q4 复盘会五步法（时间线 → 三类失败分流 → math 改进 → 剧本回写 → 不复仇）+ Q5 收官五连自检·金句「**检测压缩窗口，调度分配带宽，扫描清点资产，披露兑现承诺——而拓扑排序保证这一切单调收敛，关键路径保证『还要多久』有数学答案。**」**想看今天的内容?直接点上面 👆**
 ---
 
 ## 🗓 周计划(穿插式,不累死)
@@ -41,7 +41,7 @@
 
 > 💡 **节奏设计**:周一/周五主菜(重难点),周三换口味(数据结构/算法),周六复盘,周日彻底休息。
 >
-> 🔥 **当前状态**：Week 29「安全运营工程化」**Day 5 进行中 📋**（Day 180 凭证轮换拓扑排序 ✓ → Day 181 检测工程与信号关联 ✓ → Day 182 事件响应编排 ✓ → Day 183 内容密钥扫描 ✓ → Day 184 披露与合规 = 并发披露义务排期 ✓ → 复盘 → 收官）。上一周：Week 28「Multi-Agent 系统架构实战」已收官 🏁（Day 174 秘密传播 ✓ → Day 175 消息协议与安全通信 ✓ → Day 176 拜占庭容错与群体决策 ✓ → Day 177 信任金字塔全图 + 混合模拟面试 ✓ → Day 178 关键连接 Tarjan 割边 + 混沌测试 ✓ → Day 179 Aho-Corasick 攻击行为序列检测 + 评测规模化收官 ✓）。上上周：Week 27「推理成本与容量工程实战」已收官 🏁（LC 621 排队论·LC 1235 加权区间调度·成本-容量-路由一体化控制台 ✓）。**每日更新从未中断，连续 184 天。**
+> 🔥 **当前状态**：Week 29「安全运营工程化」**已收官 🏁（Day 180 凭证轮换拓扑排序 ✓ → Day 181 检测工程与信号关联 ✓ → Day 182 事件响应编排 ✓ → Day 183 内容密钥扫描 ✓ → Day 184 披露与合规 ✓ → Day 185 复盘收官 = 关键路径 + 混合模拟面试 ✓）**。上一周：Week 28「Multi-Agent 系统架构实战」已收官 🏁（Day 174 秘密传播 ✓ → Day 175 消息协议与安全通信 ✓ → Day 176 拜占庭容错与群体决策 ✓ → Day 177 信任金字塔全图 + 混合模拟面试 ✓ → Day 178 关键连接 Tarjan 割边 + 混沌测试 ✓ → Day 179 Aho-Corasick 攻击行为序列检测 + 评测规模化收官 ✓）。上上周：Week 27「推理成本与容量工程实战」已收官 🏁（LC 621 排队论·LC 1235 加权区间调度·成本-容量-路由一体化控制台 ✓）。**每日更新从未中断，连续 185 天。**
 
 ---
 
@@ -75,10 +75,10 @@ memory/       # 进度追踪 & 学习笔记
 ```
 
 **最新内容**（倒序）：
+- 🏁 [Day 185 — 事件全链路收敛时间（拓扑排序 + 关键路径 DP：Kahn 剥离·dp[v] = dur[v] + max(dp[u])·O(V+E)·复盘会终极问题「还要多久」）/ Week 29 复盘收官日](week29/2026-12-06-week29-finale-critical-path-security-ops.md)（**Kahn + 关键路径：Go 实测 DoorDash 式 12 任务 DAG = 29h·关键路径 7 节点·执法协调 slack=8h·三坑[dp 初始化/拓扑序当答案/环检测]/进阶六连[parent 回溯/k 有限 = NP-hard + 列表调度 2-1/k/压缩只压关键路径/PERT 三点/共享小组退回双堆/增量拓扑]** / 五课串讲一张图：检测压缩窗口 → 止血单调收敛 → 清点资产 → 分配带宽 → 兑现承诺 → 关键路径保证诚实 / 热点：**DoorDash 周末跟踪（12/6 shattered.io：4 国 0 计数·accessed vs taken 措辞·FBI ARTEX + GTG-1002 80-90% 战术工作）**·**Cloudflare Project Quantum Leap（12/3：PQC 全线 2029→2027·73% 连接已 PQ）**·**NIST 预告更激进时间表（方向已给日期未出）**·**OpenAI + Anthropic 12/5 据报道联合声明** / 面试技巧：全链路系统五层设计 + AI 攻击检测响应 + Cloudflare 速度三层拆解 + 复盘会五步法 + 收官五连自检·金句「**所有『响应快』的故事，拆开都是『准备早』。**」）
 - 📋 [Day 184 — 并发披露义务排期（排序 + 最小堆 = 合规团队要几个人：先释放已交稿再派活·最大区间重叠 = 峰值并发·O(n log n)）/ 披露与合规日](week29/2026-12-05-disclosure-compliance-concurrent-obligations.md)（**按 discover 排序 + 小顶堆·for 循环释放 submit <= discover·堆 max = 最少专员**（Go 实测：拖到最后披露峰值 3 vs Todoist 式 10min 披露峰值 2 = 披露速度 = 合规容量管理·三坑：释放派活顺序/<= 无缝衔接/只 peek 不 pop·进阶：专员异构分桶/Moore-Hodgson 迟交数/抢占告警/Merkle 审计/峰值报告/时钟计算器最该单测） / 工程映射：**披露拖延 = 推高自己的并发峰值** / 热点：**DoorDash 披露 AI 工具攻击（12/3-4：负面披露 = 密码支付卡未受影响 + 执法 + 独立 IR 双背书）**·**NSA 双声明结构（别恐慌 × 别拖延·分受众）**·**Matthew Prince「can't give you all the details yet」+ NIST 先方向后死线 = 披露 what/who/when 暂缓 how**·**Tailscale 本周发版 ML-KEM-768（合规以天计）** / 面试技巧：披露时机四约束框架 + GDPR 72h 从「意识到」起算 + 五受众五颗粒度 + 披露流水线五层设计 + 「老板不让上报」升级五步·金句「**披露决策不是即兴创作，而是预演剧本的执行——对监管快，对用户准，对攻击者慢。**」）
 - 🔑 [Day 183 — 内容密钥扫描（滑动窗口 + 增量熵 = 静态分析三件套之熵检测层：字符集分桶·H = log2(L) − Σc·log2c/L·O(1) 增量·极大段合并·O(m)）/ 内容密钥扫描日](week29/2026-12-04-content-secret-scanning-static-analysis-trio.md)（**熵公式变形 + 滑动窗口增量维护：T=Σc·log2c 每步只动两项 → O(1)/步·O(m) 全程**（Go 实测五样本：随机 32 字符 token H=5.00 命中 / AKIA 示例密钥模式层命中但熵仅 3.68 漏检 = 两层互补铁证 / UUID 拆碎淘汰 / hex SHA 熵上限 4.0 天然免疫 / 英文低熵免疫·三坑：0×log0=NaN/熵上限=log2(L) 阈值天花板/log2 vs ln 差 1.4427 倍·进阶：多窗口变长密钥/字符集归一化/结构白名单前置/AC 串联 = BM 提名-验票凭证版/拼接拆分 = 污点分析边界/SIMD + 查表 + mmap） / 工程映射：**三件套分层串联漏斗**（模式层[快准窄] → 熵层[广噪 O(m)] → 验证层[--only-verified 定生死]·每层为下一层降负） / 热点：**NSA 连夜警告 + 八大公司联合声明（12/3：立即加速 PQC 迁移·Anthropic 格密码研究动摇 ML-KEM/ML-DSA·Cloudflare CEO「Do not ignore this. Yes, it's a big deal.」）**·**2026 工具大洗牌（Gitleaks 维护模式→Betterleaks·TruffleHog 11/4 已验证 140 万活跃凭证·GitGuardian AI Hooks 拦 AI agent 上下文·GitHub 拆 Secret Protection 独立付费）**·**re:Invent 收官日（agent 上下文凭证 = 机器速度泄露面）** / 面试技巧：crypto inventory 五层设计（三件套盘点 → 拓扑序依赖 → 优先级 → hybrid 双轨 → 台账差分）+ 工具选型三连问 + 密钥泄露五步（发现→验证活跃→拓扑序轮换→历史清除 = 卫生→暴露面评估）+ 误报治理三层话术（数学天花板/结构白名单/分层漏斗）·金句「**扫描清单的尽头是资产台账——因为连加密算法本身都会过期。**」）
 - 🚨 [Day 182 — 多战役并行响应调度（时间线扫描 + 双堆 = 事件响应编排的算法内核：severity 大顶堆分诊·忙碌小顶堆跳表·离散事件模拟·抢占 = 调度版 escalation·aging 防饿死·O(n log n)）/ 事件响应编排日](week29/2026-12-03-incident-response-orchestration-parallel-scheduling.md)（**时间线扫描 + 双堆：就绪大顶堆（severity）+ 忙碌小顶堆（完工时刻）+ free 计数·释放先于派活·空转跳表 = 离散事件模拟精髓·O(n log n)**（Go 实测 SOC 一天 6 事件 2 小组：GT13 HFS 沦陷 95 > KEV TYPO3 90 > AI 撞库 85 > 扫描 20·FIFO 会把战役级排在工单后面·三坑：释放入列顺序写反/空转不跳表/ties 忘 tiebreaker·进阶六连：抢占 + minSlice 防抖 = Linux CFS 共同难题/aging = 懂 MLFQ/SLA 违约预测/小组异构 = SOAR 分派内核/依赖 = Day 180 拓扑客串/10⁷ = 桶排 + severity 分桶） / 工程映射：**事件响应编排 = 机器速度的调度器**（severity 堆 = triage 队列·忙碌堆 = 小组看板·抢占 = 战役打断常规·老化 = 工单兜底·异构路由 = playbook 技能标签） / 热点：**黄仁勋参院听证今天现场（12/3：开场「我当时没有看清」vs 两党「蓄意视而不见」·辞职 → 白宫介入 → 复职 = 五周五个响应节点·时间线失守：加密消息消失 + 频繁「不记得」= 危机沟通反面教材）**·**Perplexity 披露被自主 AI 黑客攻击（12/3：LLM agent 代理池 + SSRF·13 分钟 48,000 次请求·自家 Computer agent 平台检出 = agent 打 agent·agent 抓 agent）**·**re:Invent Day 2 Swami keynote（12/2：Gartner 用例涨 4 倍成功率没动·agent 机器速度 → 基础设施 = 瓶颈）**·**GT13 双线作战（扫描 + 在野利用并行 = 同一攻击者多战役抢响应带宽）** / 面试技巧：调度器视角答「你怎么理解事件响应」+ 危机沟通三件套（可验证时间线·不消失记录·可执行整改时间表）+ 多任务并行 STAR 升级版（软技能讲成算法问题）+ SOC 调度四件套·金句「**响应编排的终极产物不是工单，是时间线。人类指挥官的价值，是给 severity 打分，和决定什么时候打破规则。**」）
-- 🔐 [Day 181 — 多信号关联检测（滑动窗口 + 变点检测 = 检测工程的算法内核：双指针哈希计数·种类/广度双阈值·跨源关联 BFS·变点二分·O(n)）/ 检测工程日](week29/2026-12-02-multi-signal-correlation-detection-engineering.md)（**双指针滑动窗口 + 哈希计数：超窗收缩·计数归零 delete（len = 种类数 = 题眼）·按 srcIp 分桶·O(n)**（Go 实测 GT13 式攻击链关联命中 + 扫描器不误报·三坑：收缩方向/删除键时机/全局窗口混源·进阶六连：跨源 BFS 中继链/变点 = 二分 + 前缀和 + CUSUM/severity 加权/告警预算 + 冷却期/流式双端队列/时间无序桶内堆） / 工程映射：**检测工程 = 规则即代码的关联引擎**（W = Sigma timeframe·K = kill chain TTP·M = 横向广度·告警预算 = 分析师容量） / 热点：**re:Invent 首日 IAM for Agents + Greenlight（agent 身份 = 新边界·trust/cost/security 三拦路虎）**·**CISA KEV 12 月首更 GT13 上目录（弱信号 10 月出现 12 月入 = 检测窗口期）**·**黄仁勋双重听证（12/1 众议院 → 12/3 参议院·芯片流向 = 检测关联）**·**BOD 26-04（3 天死线 + 取证分诊 = 先检测后修复成政策）** / 面试技巧：re:Invent 三句话模板（身份 = 入场券·行为检测 = 裁判）+ 告警疲劳 STAR + 数十亿 agent 安全四层（身份/规则/检测/响应）·金句「**单事件合规、序列恶意的时代，检测不是设阈值，而是做关联。身份决定谁可以进来，行为决定谁应该留下。**」）
 
 
 1. 点右上角 ⭐ **Star** 本仓库(给自己一点仪式感)
@@ -148,9 +148,9 @@ if (n == -1 && errno == EAGAIN) {
 
 ## 📊 进度追踪
 
-当前进度：**Week 29 Day 184 📋 披露与合规日 · 并发披露义务排期（排序 + 最小堆 = 合规团队要几个人）**（✅ 按 discover 排序 + 小顶堆存忙到几点·for 循环释放所有 submit <= discover·堆大小历史 max = 最少专员·O(n log n)·Go 实测拖到最后披露峰值 3 vs Todoist 式 10 分钟披露峰值 2 = 披露速度本身 = 合规容量管理·三坑[释放派活顺序/<= 无缝衔接/只 peek 不 pop]·进阶六连[专员异构/Moore-Hodgson/抢占预警/Merkle 审计/峰值报告/时钟计算器单测] + DoorDash 12/3-4 披露 AI 工具攻击[负面披露 = 密码支付卡未受影响 + 执法 + 独立 IR 双背书] + NSA 双声明结构[别恐慌 × 别拖延] + Matthew Prince「can't give you all the details yet」+ NIST 先方向后死线 = 披露 what/who/when 暂缓 how + Tailscale 本周发版 ML-KEM-768 = 合规以天计 + 披露时机四约束框架 + GDPR 72h 从「意识到」起算 + 五受众五颗粒度 + 披露流水线五层设计 + 「老板不让上报」升级五步）·**Day 185（Week 29 Day 6）周日 2026-12-06 待开始**（Week 29 复盘收官日·候选：安全运营工程化全周五课串讲[拓扑排序 → 关联检测 → 调度 → 熵扫描 → 披露排期] + 混合模拟面试）
+当前进度：**Week 29 Day 185 🏁 复盘收官日 · 事件全链路收敛时间（拓扑排序 + 关键路径 = 复盘会的终极问题）**（✅ Kahn 拓扑 + dp[v] = dur[v] + max(dp[u])·答案 = max(dp) = DAG 最长路径·O(V+E)·Go 实测 DoorDash 式 12 任务 DAG 收敛 29h：关键路径 = 接入打标→依赖图重建→凭证轮换→materiality 评审→披露稿→披露→复盘·执法协调 slack=8h = 加人也白搭·三坑[dp 初始化漏加自身耗时/拓扑序当答案/环检测只做一半]·进阶六连[parent 回溯/k 有限 = NP-hard + 列表调度 2-1/k/压缩只压关键路径/PERT 三点估计报区间/多事件共享小组退回双堆 = 理论下界 vs 现实上界/增量拓扑] + DoorDash 周末跟踪 12/6 shattered.io 头条[4 国 0 计数 = 美加澳新·Deliveroo/Wolt 排除·accessed vs taken 措辞之争·FBI ARTEX + GTG-1002 AI 执行 80-90% 战术工作] + Cloudflare Quantum Leap 12/3[全 PQC 2029→2027·73% 连接已 PQ = 信号强度 × 准备度] + NIST 预告更激进时间表[方向已给日期未出] + OpenAI + Anthropic 12/5 据报道联合声明[迁移提前 2027 H1] + 五课串讲一张图 + 复盘会五步法 + 收官五连自检）·**Day 186（Week 30 Day 1）周一 2026-12-07 待开始**（新一周开营·方向候选：PQC 迁移工程化[crypto inventory → hybrid 证书 → 台账差分]·时事前瞻：黄仁勋 12/9 众院闭门听证·NIST 修订时间表发布窗口·DoorDash 受影响人数是否公开·Anthropic 12/21 入纳斯达克 100 倒计时 15 天）
 
-**更新记录**：已连续更新 **184** 天
+**更新记录**：已连续更新 **185** 天
 详细进度见 [`memory/interview-prep.md`](memory/interview-prep.md)。
 
 ---
