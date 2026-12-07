@@ -70,6 +70,7 @@ week25/   # Agentic RL 训练基础设施实战(rollout 与异步解耦/权重�
 week26/   # 推理成本与容量工程实战(负载均衡调度/排队论与容量水位线/电力成本与潮汐调度/容量规划与成本归因/一体化控制台)
 week28/   # Multi-Agent 系统架构实战(秘密传播/消息协议与安全通信/拜占庭容错/信任金字塔/混沌测试/Aho-Corasick 攻击序列检测)
 week29/   # 安全运营工程化(凭证轮换拓扑排序/检测工程/事件响应/内容密钥扫描/披露与合规)
+week30/   # PQC 迁移工程化(双轨覆盖/台账差分/排期覆盖/日志监控/crypto-agility)
 agent-tips/   # 每日 Agent 工具技巧(Claude Code / Kimi Code / Windsurf)
 memory/       # 进度追踪 & 学习笔记
 ```
