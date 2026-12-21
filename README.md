@@ -1,7 +1,7 @@
 # 🎯 Interview Prep - 每天一道题,六周拿下大厂 Offer
 
-[![Progress](https://img.shields.io/badge/进度-Week%2032%20Day%20199-blue)](./memory/interview-prep.md)
-[![Daily Update](https://img.shields.io/badge/🔥%20每日更新-已连续%20199%20天-success)](https://github.com/albert-lv/interview-prep/commits/main)
+[![Progress](https://img.shields.io/badge/进度-Week%2032%20Day%20200-blue)](./memory/interview-prep.md)
+[![Daily Update](https://img.shields.io/badge/🔥%20每日更新-已连续%20200%20天-success)](https://github.com/albert-lv/interview-prep/commits/main)
 [![Last Commit](https://img.shields.io/github/last-commit/albert-lv/interview-prep/main?label=上次更新)](https://github.com/albert-lv/interview-prep/commits/main)
 [![Topics](https://img.shields.io/badge/覆盖-算法%20%7C%20OS%20%7C%20网络%20%7C%20系统设计-orange)]()
 
@@ -9,7 +9,7 @@
 >
 > 每天 20:42 自动推送:一道算法题 + 一页面试速查。跟着走,6 周后你会感谢自己。
 >
-> 🎉 **连续更新 199 天，从未中断！**
+> 🎉 **连续更新 200 天，从未中断！**
 
 ---
 
@@ -19,7 +19,7 @@
 
 | 特性 | 说明 |
 |---|---|
-| 🔄 **每日双更** | 早上 Agent 工具技巧，晚上算法 + 面试考点，**已连续更新 199 天** |
+| 🔄 **每日双更** | 早上 Agent 工具技巧，晚上算法 + 面试考点，**已连续更新 200 天** |
 | 📅 **6 周系统计划** | 不是零散刷题,按主题递进(DP → 数据结构 → 网络 → 系统设计) |
 | 🎤 **面试导向** | 每道题带「面试官会怎么问」+「一句话速答」 |
 | ✅ **可运行代码** | 不是伪代码,是能直接 `gcc` 或 `go run` 的 |
@@ -41,7 +41,7 @@
 
 > 💡 **节奏设计**:周一/周五主菜(重难点),周三换口味(数据结构/算法),周六复盘,周日彻底休息。
 >
-> 🔥 **当前状态**：Week 32「Agent 评测与红队规模化」**开营第 2 天 🔥（Day 199 序贯概率比检验 SPRT = Agent 评测的早停引擎 ✓ → Day 200 🎉 生成式红队编排引擎 TS 调度 + SPRT 监控 + 成本感知 ✓ · Wald 序贯检验 + LLR 增量 O(1) + 预注册阈值 A/B + 无差异区诚实烧钱 · Go 实测：固定 n=54 → SPRT 平均 27.9–48.7 省 10–48% · naive peeking 假阳性 0.225 = 4.5× 膨胀 vs SPRT 0.048 · pass³ 池化 Jensen 低估 7.3% + CI 覆盖率 95%→84% 塌陷 = 「任务才是最小 i.i.d. 单元」· 一句话主线：统计学债务是评测规模化的头号敌人——peeking 偷来的显著性、judge 同族的默契、attempt 冒充的样本量，每一笔都连本带利还在线上事故里 · 呼应 AgentOrdeal 可复现基准（12/15）+ Evaluation Cards 锁版纪律（12/16）+ SoK「benchmark 分数 ≠ 上线安全性」（12/4）+ NIST 定制攻击 81% vs 11% · 试 25 次 57%→80% + Anthropic 75%→42% + tau-bench pass^8<25% + 雀巢 $80M 勒索 12/26 死线 = 每份 eval card 都是法庭举证 + 德勤 81 天潜伏 = 评测频率本身是安全指标 + Reuters「AI 债务震动信贷市场」= 评测预算之争）**。上一周：Week 31「AI 攻防工程化」**已收官 🏁（Day 192-198 ✓ · 六道防线：BF 闸门 → 画像 → 限流 → 熔断 → 混沌 → 成本熔断 → 共享时间底座 = 「六道防线，一本账」）**。上上周：Week 30「PQC 迁移工程化」**已收官 🏁（Day 186-191 ✓）**。**每日更新从未中断，连续 199 天。**
+> 🔥 **当前状态**：Week 32「Agent 评测与红队规模化」**开营第 2 天 🔥（Day 199 序贯概率比检验 SPRT = Agent 评测的早停引擎 ✓ → Day 200 🎉 生成式红队编排引擎 TS 调度 + SPRT 监控 + 成本感知 ✓ · Wald 序贯检验 + LLR 增量 O(1) + 预注册阈值 A/B + 无差异区诚实烧钱 · Go 实测：固定 n=54 → SPRT 平均 27.9–48.7 省 10–48% · naive peeking 假阳性 0.225 = 4.5× 膨胀 vs SPRT 0.048 · pass³ 池化 Jensen 低估 7.3% + CI 覆盖率 95%→84% 塌陷 = 「任务才是最小 i.i.d. 单元」· 一句话主线：统计学债务是评测规模化的头号敌人——peeking 偷来的显著性、judge 同族的默契、attempt 冒充的样本量，每一笔都连本带利还在线上事故里 · 呼应 AgentOrdeal 可复现基准（12/15）+ Evaluation Cards 锁版纪律（12/16）+ SoK「benchmark 分数 ≠ 上线安全性」（12/4）+ NIST 定制攻击 81% vs 11% · 试 25 次 57%→80% + Anthropic 75%→42% + tau-bench pass^8<25% + 雀巢 $80M 勒索 12/26 死线 = 每份 eval card 都是法庭举证 + 德勤 81 天潜伏 = 评测频率本身是安全指标 + Reuters「AI 债务震动信贷市场」= 评测预算之争）**。上一周：Week 31「AI 攻防工程化」**已收官 🏁（Day 192-198 ✓ · 六道防线：BF 闸门 → 画像 → 限流 → 熔断 → 混沌 → 成本熔断 → 共享时间底座 = 「六道防线，一本账」）**。上上周：Week 30「PQC 迁移工程化」**已收官 🏁（Day 186-191 ✓）**。**每日更新从未中断，连续 200 天 🎉。**
 
 
 ---
